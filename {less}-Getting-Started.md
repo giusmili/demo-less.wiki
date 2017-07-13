@@ -8,4 +8,17 @@ Le côté client est le moyen le plus simple de démarrer et de développer avec
 Pour commencer, liez vos feuilles de style.less avec l'attribut rel défini sur "stylesheet / less":<br>
 <pre>&lt;link rel="stylesheet/less" type="text/css" href="styles.less" /&gt;</pre>
 Ensuite, téléchargez less.js et incluez-le dans une balise <script> </ script> dans l'élément <head> de votre page:<br> https://raw.githubusercontent.com/less/less.js/v2.7.2/dist/less.min.js<br>
+Dans votre projet ajoutez un dossier js pour y inclure le fichier less.min.js
+```js
+less = {
+    env: "development",
+    async: false,
+    fileAsync: false,
+    poll: 1000,
+    functions: {},
+    dumpLineNumbers: "comments",
+    relativeUrls: false,
+    rootpath: ":/a.com/"
+  };
+```
 
