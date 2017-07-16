@@ -1,7 +1,7 @@
 # Welcome to the demo-less wiki!
 Less est un pré-processeur CSS, ce qui signifie qu'il étend le langage CSS, en ajoutant des fonctionnalités qui permettent des variables, des mixins, des fonctions et de nombreuses autres techniques qui vous permettent de rendre CSS plus maintenable, pouvant être abordable et extensible.
 
-Moins se déroule dans Node, dans le navigateur et à l'intérieur de Rhino. Il existe également de nombreux outils tiers qui vous permettent de compiler vos fichiers et de surveiller les changements. L'éditeur en ligne est l'endroit le plus rapide pour les premières expériences avec Less.
+Il existe également de nombreux outils tiers qui vous permettent de compiler vos fichiers et de surveiller les changements. L'éditeur en ligne est l'endroit le plus rapide pour les premières expériences avec Less.
 ## Utilisation côté client
 Le côté client est le moyen le plus simple de démarrer et de développer avec moins d'effort, mais en production, lorsque les performances et la fiabilité sont importantes, nous vous recommandons de compiler à l'aide de node.js ou de l'un des nombreux outils tiers disponibles.
 
